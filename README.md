@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1c1c1c&height=200&section=header&text=Hi%20👋%20I'm%20Mohamed%20Ben%20Khemis&fontSize=30&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1c1c1c&height=200&section=header&text=Mohamed%20Ben%20Khemis&fontSize=30&fontColor=ffffff" />
 </p>
 
 <h3 align="center">Tech Lead DevOps · SRE · Go & Kubernetes operators · CKAD</h3>
