@@ -33,7 +33,6 @@
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="40" height="40" alt="Go"/>
 <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="40" height="40" alt="Kubernetes"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" height="40" alt="Docker"/>
-<img src="https://helm.sh/img/helm.svg" width="40" height="40" alt="Helm"/>
 <img src="https://argo-cd.readthedocs.io/en/stable/assets/logo.png" width="40" height="40" alt="Argo CD"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="40" height="40" alt="Terraform"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" width="40" height="40" alt="AWS"/>
@@ -41,10 +40,9 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Grafana_icon.svg" width="40" height="40" alt="Grafana"/>
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Istio-bluelogo-nobackground-unframed.svg" width="40" height="40" alt="Istio"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="40" height="40" alt="GitHub Actions"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="40" height="40" alt="Bash"/>
 </p>
 
-`Kubebuilder` · `controller-runtime` · `client-go` · `gRPC` · `EKS` · `GKE` · `Terragrunt` · `GitLab CI` · `Loki` · `Tempo` · `OpenTelemetry` · `containerd`
+`Helm` · `Kubebuilder` · `controller-runtime` · `client-go` · `gRPC` · `EKS` · `GKE` · `Terragrunt` · `GitLab CI` · `Loki` · `Tempo` · `OpenTelemetry` · `containerd`
 
 ---
 
